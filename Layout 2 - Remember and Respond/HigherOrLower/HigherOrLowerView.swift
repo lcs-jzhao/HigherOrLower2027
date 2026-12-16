@@ -104,7 +104,9 @@ struct HigherOrLowerView: View {
 
 }
 
+
+}
+
 #Preview {
     HigherOrLowerView()
-}
 }
