@@ -55,10 +55,12 @@ struct HigherOrLowerView: View {
             // The card showing now.
             Text("\(game.currentCard)")
                 .font(.system(size: 80))
-                .foregroundStyle(Color.black)
+                .foregroundStyle(Color.red)
                 .frame(width: 120, height: 180)
+                .background(Color.green.opacity(0.35))
                 .background(Color.white)
                 .clipShape(RoundedRectangle(cornerRadius: 16))
+                .shadow(radius: 8)
 
             // A message for the player.
             Text(game.message)
